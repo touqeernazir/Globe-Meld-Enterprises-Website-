@@ -1,6 +1,6 @@
 import { useState, useEffect, FormEvent } from 'react';
 import { Mail, MapPin, MessageCircle, Phone, CheckCircle2, AlertCircle } from 'lucide-react';
-import { COMPANY } from '../data/company';
+import { COMPANY } from '../catalog/company';
 import { useRouter } from '../components/RouterContext';
 
 interface SubmitOutcome {

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { IMPORT_PRODUCTS } from '../data/products';
-import { PAKISTAN_IMPORT_PROCESS } from '../data/tradeKnowledge';
+import { IMPORT_PRODUCTS } from '../catalog/products';
+import { PAKISTAN_IMPORT_PROCESS } from '../catalog/tradeKnowledge';
 import { useRouter } from '../components/RouterContext';
 import { SpiceArtwork } from '../components/SpiceArtwork';
 

@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import { ALL_PRODUCTS, getProductBySlug } from '../data/products';
+import { ALL_PRODUCTS, getProductBySlug } from '../catalog/products';
 import { useRouter } from '../components/RouterContext';
 import { SafeImage } from '../components/SafeImage';
 import { SpiceArtwork } from '../components/SpiceArtwork';

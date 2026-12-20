@@ -1,8 +1,8 @@
 import { useState, useEffect, FormEvent } from 'react';
 import { CheckCircle2, AlertCircle } from 'lucide-react';
-import { COMPANY } from '../data/company';
-import { EXPORT_CATEGORIES } from '../data/products';
-import { INCOTERMS_2020 } from '../data/tradeKnowledge';
+import { COMPANY } from '../catalog/company';
+import { EXPORT_CATEGORIES } from '../catalog/products';
+import { INCOTERMS_2020 } from '../catalog/tradeKnowledge';
 import { useRouter } from '../components/RouterContext';
 
 interface QuoteOutcome {

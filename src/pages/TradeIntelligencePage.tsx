@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { INTELLIGENCE_CATEGORIES } from '../data/tradeKnowledge';
+import { INTELLIGENCE_CATEGORIES } from '../catalog/tradeKnowledge';
 import { useRouter } from '../components/RouterContext';
 
 export function TradeIntelligencePage() {

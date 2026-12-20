@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { COMPANY } from '../data/company';
+import { COMPANY } from '../catalog/company';
 
 interface RegionCoords {
   id: string;

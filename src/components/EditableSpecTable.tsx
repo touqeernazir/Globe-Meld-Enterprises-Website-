@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { RotateCcw, ArrowRight } from 'lucide-react';
-import { ProductSpecField } from '../data/products';
+import { ProductSpecField } from '../catalog/products';
 
 interface EditableSpecTableProps {
   specs: ProductSpecField[];

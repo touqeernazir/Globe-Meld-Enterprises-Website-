@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { COMPANY } from '../data/company';
+import { COMPANY } from '../catalog/company';
 import { useRouter } from '../components/RouterContext';
 
 export function ServicesPage() {

@@ -6,7 +6,7 @@ import {
   QUALITY_STANDARDS,
   PAKISTAN_EXPORT_PROCESS,
   PAKISTAN_IMPORT_PROCESS,
-} from '../data/tradeKnowledge';
+} from '../catalog/tradeKnowledge';
 import { useRouter } from '../components/RouterContext';
 
 type TradeTab = 'export-docs' | 'import-docs' | 'incoterms' | 'standards' | 'processes';

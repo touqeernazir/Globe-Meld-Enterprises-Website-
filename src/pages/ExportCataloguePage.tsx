@@ -7,7 +7,7 @@ import {
   RICE_PROCESSING_OPTIONS,
   RICE_SUPPLY_STEPS,
   SESAME_COMPARISON,
-} from '../data/products';
+} from '../catalog/products';
 import { useRouter } from '../components/RouterContext';
 import { SafeImage } from '../components/SafeImage';
 

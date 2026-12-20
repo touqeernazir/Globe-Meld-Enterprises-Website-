@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { ChevronDown, Menu, X } from 'lucide-react';
 import { useRouter } from './RouterContext';
-import { EXPORT_CATEGORIES } from '../data/products';
+import { EXPORT_CATEGORIES } from '../catalog/products';
 
 function BrandMark() {
   return (

@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { ArrowRight } from 'lucide-react';
-import { COMPANY } from '../data/company';
-import { CATEGORY_IMAGES, EXPORT_CATEGORIES, IMPORT_PRODUCTS } from '../data/products';
+import { COMPANY } from '../catalog/company';
+import { CATEGORY_IMAGES, EXPORT_CATEGORIES, IMPORT_PRODUCTS } from '../catalog/products';
 import { useRouter } from '../components/RouterContext';
 import { SafeImage } from '../components/SafeImage';
 import { SpiceArtwork } from '../components/SpiceArtwork';

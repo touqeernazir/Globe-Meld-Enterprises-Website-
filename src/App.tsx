@@ -11,7 +11,7 @@ import { TradeDocumentationPage } from './pages/TradeDocumentationPage';
 import { TradeIntelligencePage } from './pages/TradeIntelligencePage';
 import { ContactPage } from './pages/ContactPage';
 import { RequestQuotePage } from './pages/RequestQuotePage';
-import { EXPORT_CATEGORIES, ExportCategoryId } from './data/products';
+import { EXPORT_CATEGORIES, ExportCategoryId } from './catalog/products';
 
 function PageSwitch() {
   const { pathname } = useRouter();

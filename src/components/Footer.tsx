@@ -1,5 +1,5 @@
 import { Mail, MapPin, Phone } from 'lucide-react';
-import { COMPANY } from '../data/company';
+import { COMPANY } from '../catalog/company';
 import { useRouter } from './RouterContext';
 
 export function Footer() {

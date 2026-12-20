@@ -11,7 +11,7 @@ const app = express();
 const PORT = Number(process.env.PORT || 3000);
 const isProduction = process.env.NODE_ENV === 'production';
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = path.resolve(process.cwd(), '.runtime-submissions');
 const SUBMISSIONS_FILE = path.resolve(DATA_DIR, 'submissions.json');
 
 interface StoredSubmission {
