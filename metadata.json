@@ -1,0 +1,6 @@
+{
+  "name": "Globe Meld Enterprises",
+  "description": "Pakistan-based international import, export, and commodity trading company supplying Himalayan pink salt, Basmati rice, sesame seeds, dehydrated onions, and moringa products worldwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
